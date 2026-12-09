@@ -2,12 +2,12 @@ import os
 
 from models.registro_log import RegistroLog
 
-def contar_registro(ruta):
+def contar_registros(ruta):
     return os.path.getsize(ruta) // RegistroLog.LONGITUD_LINEA
 
 def buscar_en_archivo(ruta, marca_tiempo_busqueda):
     indice_inferior = 0
-    indice_superior = contar_registro(ruta) - 1
+    indice_superior = contar_registros(ruta) - 1
     with open(ruta, "rb") as archivo:
         while indice_inferior <= indice_superior:
             indice_medio = (indice_inferior + indice_superior) // 2

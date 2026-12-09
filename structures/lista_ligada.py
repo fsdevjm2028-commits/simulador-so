@@ -38,7 +38,7 @@ class ListaLigada:
     def insertar_despues(self, nodo_referencia, dato):
         nuevo_nodo = Nodo(dato)
         nuevo_nodo.siguiente = nodo_referencia.siguiente
-        nodo_referencia.seguiente = nuevo_nodo
+        nodo_referencia.siguiente = nuevo_nodo
         self.tamano += 1
 
     def eliminar_al_inicio(self):
